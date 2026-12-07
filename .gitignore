@@ -221,3 +221,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# LLMPecker experiment artifacts
+*.py[cod]
+.venv/
+model/
+datasets/
+third_party/
+checkpoints/
+data/
+log/
+results/
+*.pt
+*.pth
+*.bin
+*.nemo
+*.safetensors
+*.zip
+*.tar.gz
+offline_prior.json
+offline_prior.window_metrics.csv
+offline_policy.json
